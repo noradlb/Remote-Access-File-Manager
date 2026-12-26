@@ -1,3 +1,7 @@
 ﻿2026-12-25 23:02:10 Server listening on 0.0.0.0:30009
 2026-12-25 23:02:33 Agent connected: DESKTOP-TAP0BHR\MONSTERMC  [13.60.79.20:57498] (TLS Tls12)
 2026-12-25 23:03:48 Server stopped.
+2026-12-25 23:59:24 Server listening on 0.0.0.0:30009
+2026-12-25 23:59:28 Agent connected: DESKTOP-TAP0BHR\MONSTERMC  [13.60.79.20:56552] (TLS Tls12)
+2026-12-25 23:59:34 Agent disconnected: DESKTOP-TAP0BHR\MONSTERMC  [13.60.79.20:56552] (Server is changing its listening endpoint)
+2026-12-25 23:59:34 Server listening on 127.0.0.1:30009 (listener restarted)

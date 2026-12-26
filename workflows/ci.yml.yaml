@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-and-test:
+    runs-on: windows-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build
+        shell: powershell
+        run: powershell -ExecutionPolicy Bypass -File .\build.ps1 -SkipPackage
+
+      - name: Protocol tests
+        shell: powershell
+        run: powershell -ExecutionPolicy Bypass -File .\tests\run_tests.ps1 -SkipGui
